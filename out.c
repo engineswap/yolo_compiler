@@ -1,9 +1,7 @@
 #include <stdio.h>
-int main() {
-  float x;
-  x = 1;
-  if (x == 1) {
-    printf("%.2f\n", (float)(x));
-  }
-  return 0;
+int main(){
+while(1==1){
+printf("INFINITY AND BEYOND\n");
+}
+return 0;
 }
